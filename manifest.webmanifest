@@ -1,0 +1,20 @@
+{
+  "name": "Offline-Arcade",
+  "short_name": "Arcade",
+  "description": "10 Spiele, die komplett ohne Internet laufen: Snake, Blockfall, 2048, Minensuche, Mauerbrecher, Weltraum-Abwehr, Offline-Runner, Vier gewinnt, Sudoku und Schiffe versenken.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07071a",
+  "theme_color": "#07071a",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
